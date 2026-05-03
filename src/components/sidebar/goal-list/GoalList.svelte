@@ -12,7 +12,7 @@
 
 <div>
     <div class="w-full flex items-center justify-between mb-4 p-layout">
-        <span>Goals</span>
+        <span>Цели</span>
         <CreateGoal/>
     </div>
 

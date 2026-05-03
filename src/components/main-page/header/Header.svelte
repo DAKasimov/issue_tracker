@@ -20,7 +20,7 @@
 
         <input
                 type="text"
-                placeholder="Search"
+                placeholder="Поиск"
                 class="bg-transparent outline-0 w-full"
                 bind:value={searchTerm}
                 onkeydown={handleSearch}

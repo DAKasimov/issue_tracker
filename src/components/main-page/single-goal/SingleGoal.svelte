@@ -36,7 +36,7 @@
     <div class="flex items-center justify-between">
         <GoalProgress isAlternative progress={calcTotalProgress(activeGoal.goal)}/>
         <div class="mt-2 flex items-center gap-2 text-sm">
-            {activeGoal.goal?.tasks.length} Steps
+            Количесво задач: {activeGoal.goal?.tasks.length}
             <IconCircle Icon={Flame} className="opacity-100"/>
         </div>
     </div>
@@ -53,7 +53,7 @@
     >
         <input
                 type="text"
-                placeholder="Add a new task"
+                placeholder="Введите новую задачу"
                 class="bg-transparent outline-0 w-full"
                 bind:value={newTaskTitle}
                 on:keydown={createTask}

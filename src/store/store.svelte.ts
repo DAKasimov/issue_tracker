@@ -17,17 +17,17 @@ class PersistedState<T> {
 }
 
 export const goalsState = new PersistedState<IGoal[]>('goals', [
-    {
-        id: 'goal-1',
-        title: 'Create Growth',
-        image: '/images/wp-1.jpg',
-        bigImage : '/images/wp-1.jpg',
-        tasks: [
-            {id: 'task-1', title: 'Research market trends', isCompleted: true},
-            {id: 'task-2', title: 'Research market trends', isCompleted: false},
-            {id: 'task-3', title: 'Research market trends', isCompleted: true},
-            {id: 'task-4', title: 'Research market trends', isCompleted: false},
-            {id: 'task-5', title: 'Research market trends', isCompleted: true},
-        ]
-    }
+    // {
+    //     id: 'goal-1',
+    //     title: 'Create Growth',
+    //     image: '/images/wp-1.jpg',
+    //     bigImage : '/images/wp-1.jpg',
+    //     tasks: [
+    //         {id: 'task-1', title: 'Research market trends', isCompleted: true},
+    //         {id: 'task-2', title: 'Research market trends', isCompleted: false},
+    //         {id: 'task-3', title: 'Research market trends', isCompleted: true},
+    //         {id: 'task-4', title: 'Research market trends', isCompleted: false},
+    //         {id: 'task-5', title: 'Research market trends', isCompleted: true},
+    //     ]
+    // }
 ])

@@ -38,7 +38,7 @@
         </DropdownMenu.Trigger>
         <DropdownMenu.Content class="bg-black text-white w-full">
             <DropdownMenu.Group>
-                <DropdownMenu.Label class="text-white">Creating a Goal</DropdownMenu.Label>
+                <DropdownMenu.Label class="text-white">Создание цели</DropdownMenu.Label>
                 <DropdownMenu.Separator/>
                 <div class="p-4">
                     <div class="flex items-center gap-3 mb-3">
@@ -62,7 +62,7 @@
 
                         <input
                                 type="text"
-                                placeholder="Enter Goal Title"
+                                placeholder="Введите название цели"
                                 class="bg-transparent outline-0 w-full"
                                 bind:value={title}
                         />
@@ -74,7 +74,7 @@
                                 class="mt-3 w-full rounded bg-[#333] px-3 py-2 hover:bg-[#444] transition-colors"
                                 onclick={createGoal}
                         >
-                            Add
+                            Добавить
                         </button>
                     </div>
                 </div>
